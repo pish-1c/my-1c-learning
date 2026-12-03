@@ -19,4 +19,4 @@
 - Git и GitHub
 
 # **Прогресс обучения:**
-[Мой путь в 1С #1](https://github.com/pish-1c/my-1c-learning/issues/1)
+[Мой путь в 1С](https://github.com/pish-1c/my-1c-learning/issues/1)
