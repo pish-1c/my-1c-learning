@@ -17,3 +17,6 @@
 - 1С:Предприятие 8.3.27.1508 (учебная версия)
 - Windows
 - Git и GitHub
+
+# **Прогресс обучения:**
+[ММой путь в 1С #1](https://github.com/pish-1c/my-1c-learning/issues/1)
