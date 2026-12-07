@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Кабинеты" id="cf78be5d-cb4a-4cb1-9c1b-4f1cfe698edc" configVersion="5266b37ba8390647872b6fedac44ef3100000000"/>
+		<Metadata name="Catalog.Предметы" id="5f5e131b-0ef5-48c6-85c5-194ffb4443bb" configVersion="98a4b2313d93d2408f714c634082dbef00000000">
+			<Metadata name="Catalog.Предметы.Attribute.Кабинет" id="76ff87ad-7f47-4bf2-af99-12cf52eb879d"/>
+			<Metadata name="Catalog.Предметы.Attribute.Учитель" id="ab87af6b-13c1-4751-8942-4e741e5abfef"/>
+		</Metadata>
+		<Metadata name="Catalog.Учителя" id="18530bca-a975-4231-b69c-9a9377e36339" configVersion="b08628211d243742bb9c27cdf41041e700000000"/>
+		<Metadata name="Configuration.Дневник" id="86b8d697-8c4f-4939-be30-9bd5104edde2" configVersion="940427e7952a15499dac7c6908c23bdd00000000"/>
+		<Metadata name="Configuration.Дневник.HomePageWorkArea" id="934d542e-d505-4178-9564-e5fe960fe251.8" configVersion="6bf0aaa735085149ade33ff5fc382b5900000000"/>
+		<Metadata name="Configuration.Дневник.MainSectionCommandInterface" id="934d542e-d505-4178-9564-e5fe960fe251.9" configVersion="93d01fbc52f808408c97542e30cd30a200000000"/>
+		<Metadata name="Configuration.Дневник.ManagedApplicationModule" id="934d542e-d505-4178-9564-e5fe960fe251.6" configVersion="c90081e767f8df4d9a8b6b2c5d09478b00000000"/>
+		<Metadata name="Document.УчебныйДень" id="a509f6bf-353c-460d-8b59-3a39159b47d6" configVersion="5832ced11e49a0468e24a0501ec84fa000000000">
+			<Metadata name="Document.УчебныйДень.TabularSection.Уроки.Attribute.Предмет" id="0c6c1d54-88b8-4005-acc9-06a04dfdd09b"/>
+			<Metadata name="Document.УчебныйДень.TabularSection.Уроки.Attribute.Оценка" id="5abc784a-511c-459b-9926-1dc8338838f8"/>
+			<Metadata name="Document.УчебныйДень.TabularSection.Уроки.Attribute.ДомашнееЗадание" id="7c2a8019-addf-459c-8168-579b2c354c2c"/>
+			<Metadata name="Document.УчебныйДень.TabularSection.Уроки" id="8f06ee1d-245b-4419-8e17-7c8252c1afa5"/>
+			<Metadata name="Document.УчебныйДень.TabularSection.Уроки.Attribute.КомментарийУчителя" id="af928dfa-b2c8-4a29-a439-b4ad94b0f115"/>
+		</Metadata>
+		<Metadata name="Document.УчебныйДень.Form.ФормаДокумента" id="83ce5108-52f9-466d-b5dc-79cff7d1e5f7" configVersion="23a379fbe6303c4ca309713a88d9e5e700000000"/>
+		<Metadata name="Document.УчебныйДень.Form.ФормаДокумента.Form" id="83ce5108-52f9-466d-b5dc-79cff7d1e5f7.0" configVersion="9988daf77df7ae4d913c11c429da632f00000000"/>
+		<Metadata name="Document.УчебныйДень.Form.ФормаСписка" id="e51fb728-f1c3-491c-8491-027de46ca27a" configVersion="a2ab5ae4569fcd4c880ef925ad4b5b7e00000000"/>
+		<Metadata name="Document.УчебныйДень.Form.ФормаСписка.Form" id="e51fb728-f1c3-491c-8491-027de46ca27a.0" configVersion="ca05691eff9ba44492c7130bf6bead7500000000"/>
+		<Metadata name="Language.Русский" id="618bc560-c95e-450c-a8d8-b2e76873d3bd" configVersion="9db4d0135f872849a891b889799aa5af00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
